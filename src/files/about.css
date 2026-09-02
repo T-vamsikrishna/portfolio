@@ -1,0 +1,211 @@
+#abt{
+    width: 100%;
+
+    padding-top: 100px;
+    padding-bottom: 40px;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 30px;
+
+    background-image: url('E:\react\portfolio\public\background-images2.jpeg');
+}
+
+#top,
+#btm{
+    width: 90%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    gap: 30px;
+}
+
+.d{
+    width: 450px;
+    min-height: 280px;
+
+    border-radius: 25px;
+
+    padding: 30px;
+
+    color: white;
+
+    background: rgba(255,255,255,0.05);
+
+    backdrop-filter: blur(10px);
+
+    transition: 0.5s;
+
+    border: 2px solid rgba(255,255,255,0.1);
+
+    box-shadow: 0px 0px 20px rgba(0,0,0,0.4);
+}
+
+.d:hover{
+    transform: translateY(-10px);
+}
+
+/* Heading */
+
+.d h3{
+    display: flex;
+    align-items: center;
+
+    font-size: 30px;
+    font-weight: bold;
+
+    letter-spacing: 1px;
+}
+
+/* Bootstrap Icons */
+
+.d h3 i{
+    margin-right: 12px;
+
+    font-size: 28px;
+}
+
+/* Paragraph */
+
+.d p{
+    margin-top: 15px;
+
+    font-size: 18px;
+
+    line-height: 1.7;
+
+    color: #cfcfcf;
+}
+
+/* Underline */
+
+.line{
+    width: 90px;
+    height: 4px;
+
+    margin-top: 10px;
+    margin-bottom: 20px;
+
+    border-radius: 20px;
+}
+
+.pink{
+    background: linear-gradient(to right, #ff4d6d, transparent);
+}
+
+.blue{
+    background: linear-gradient(to right, #4d79ff, transparent);
+}
+
+.green{
+    background: linear-gradient(to right, #4dff88, transparent);
+}
+
+.purple{
+    background: linear-gradient(to right, #c04dff, transparent);
+}
+
+/* Border colors */
+
+#who{
+    border-color: #ff4d6d;
+}
+
+#what{
+    border-color: #4d79ff;
+}
+
+#whati{
+    border-color: #4dff88;
+}
+
+#myg{
+    border-color: #c04dff;
+}
+
+#who i{
+    color: #ff4d6d;
+}
+
+#what i{
+    color: #4d79ff;
+}
+
+#whati i{
+    color: #4dff88;
+}
+
+#myg i{
+    color: #c04dff;
+}
+
+/* Tablet */
+
+@media (max-width: 900px){
+
+    #top,
+    #btm{
+        flex-wrap: wrap;
+    }
+
+    .d{
+        width: 90%;
+        max-width: 600px;
+    }
+
+    .d h3{
+        font-size: 26px;
+    }
+
+    .d p{
+        font-size: 16px;
+    }
+}
+
+/* Mobile */
+
+@media (max-width: 600px){
+
+    #abt{
+        padding-top: 80px;
+        padding-bottom: 30px;
+    }
+
+    #top,
+    #btm{
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .d{
+        width: 95%;
+
+        min-height: auto;
+
+        padding: 20px;
+    }
+
+    .d h3{
+        font-size: 22px;
+    }
+
+    .d h3 i{
+        font-size: 22px;
+        margin-right: 8px;
+    }
+
+    .d p{
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    .line{
+        width: 70px;
+    }
+}

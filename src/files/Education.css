@@ -1,0 +1,237 @@
+.education-section {
+  position: relative;
+  min-height: auto;
+  overflow: hidden;
+  padding: 40px 5%;
+
+  background-image: url('E:\react\portfolio\public\background-images2.jpeg');
+  background-repeat: repeat;
+  /* background-size: 250px;
+  background-position: top left; */
+}
+
+.education-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.25);
+}
+
+.education-content {
+  position: relative;
+  z-index: 2;
+}
+
+.education-heading {
+  text-align: center;
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 30px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+
+  background: linear-gradient(
+    90deg,
+    #00f5ff,
+    #8a2be2
+  );
+
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.timeline {
+  position: relative;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.timeline::after {
+  content: "";
+  position: absolute;
+
+  width: 5px;
+
+  background: linear-gradient(
+    to bottom,
+    #00f5ff,
+    #8a2be2,
+    #00f5ff
+  );
+
+  box-shadow:
+    0 0 10px #00f5ff,
+    0 0 20px #00f5ff;
+
+  top: 0;
+  bottom: 0;
+  left: 50%;
+
+  transform: translateX(-50%);
+
+  border-radius: 10px;
+}
+
+.timeline-item {
+  position: relative;
+  width: 50%;
+  padding: 8px 25px;
+}
+
+.timeline-item.left {
+  left: 0;
+}
+
+.timeline-item.right {
+  left: 50%;
+}
+
+.timeline-item::after {
+  content: "";
+  position: absolute;
+
+  width: 18px;
+  height: 18px;
+
+  background: #00f5ff;
+
+  border: 3px solid white;
+
+  border-radius: 50%;
+
+  top: 35px;
+
+  z-index: 10;
+
+  box-shadow:
+    0 0 15px #00f5ff,
+    0 0 30px #00f5ff;
+}
+
+.timeline-item.left::after {
+  right: -10px;
+}
+
+.timeline-item.right::after {
+  left: -10px;
+}
+
+.timeline-content {
+  position: relative;
+
+  padding: 18px;
+
+  border-radius: 18px;
+
+  background: rgba(15, 23, 42, 0.95);
+
+  border: 1px solid rgba(255, 255, 255, 0.12);
+
+  transition: all 0.3s ease;
+}
+
+.timeline-content:hover {
+  transform: translateY(-8px) scale(1.03);
+
+  border-color: #00f5ff;
+
+  box-shadow:
+    0 0 25px rgba(0, 245, 255, 0.5),
+    0 0 50px rgba(138, 43, 226, 0.3);
+}
+
+.year-badge {
+  display: inline-block;
+
+  padding: 6px 14px;
+
+  border-radius: 30px;
+
+  background: linear-gradient(
+    135deg,
+    #00f5ff,
+    #8a2be2
+  );
+
+  color: white;
+
+  font-size: 0.8rem;
+  font-weight: bold;
+
+  margin-bottom: 10px;
+}
+
+.edu-icon {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.timeline-content h2 {
+  color: white;
+  font-size: 1.1rem;
+  margin: 6px 0;
+}
+
+.timeline-content h3 {
+  color: #00f5ff;
+  font-size: 0.95rem;
+  margin: 6px 0;
+}
+
+.timeline-content p {
+  color: #d3d3d3;
+  font-size: 0.85rem;
+  margin: 6px 0;
+}
+
+.score {
+  display: inline-block;
+
+  padding: 6px 12px;
+
+  border-radius: 8px;
+
+  background: rgba(0, 245, 255, 0.15);
+
+  color: #00f5ff;
+
+  font-size: 0.8rem;
+  font-weight: bold;
+
+  border: 1px solid rgba(0, 245, 255, 0.3);
+}
+
+@media (max-width: 900px) {
+  .timeline::after {
+    left: 25px;
+  }
+
+  .timeline-item {
+    width: 100%;
+    left: 0 !important;
+    padding-left: 60px;
+    padding-right: 10px;
+  }
+
+  .timeline-item.left::after,
+  .timeline-item.right::after {
+    left: 16px;
+  }
+}
+
+@media (max-width: 600px) {
+  .education-heading {
+    font-size: 1.8rem;
+  }
+
+  .timeline-content {
+    padding: 14px;
+  }
+
+  .edu-icon {
+    font-size: 1.4rem;
+  }
+
+  .timeline-content h2 {
+    font-size: 1rem;
+  }
+}
