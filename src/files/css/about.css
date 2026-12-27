@@ -12,7 +12,7 @@
 
     gap: 30px;
 
-    background-image: url('E:\react\portfolio\public\background-images2.jpeg');
+  background-image: url('./backimg.jpeg');
 }
 
 #top,

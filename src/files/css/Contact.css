@@ -2,7 +2,7 @@
   position: relative;
   overflow: hidden;
   padding: 60px 5%;
-   background-image: url('E:\react\portfolio\public\background-images2.jpeg');
+  background-image: url('./backimg.jpeg');
 }
 
 .contact-section::before {
