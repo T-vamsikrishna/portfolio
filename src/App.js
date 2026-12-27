@@ -1,13 +1,14 @@
 
 import './App.css';
-import Navbar from './files/Navbar';
-import Main from './files/Main';
+import Navbar from './files/jsx/Navbar';
+import Main from './files/jsx/Main';
 import React, { Component } from 'react'
-import About from './files/About';
-import Space from './files/Space';
-import Skills from './files/Skills';
-import Education from './files/Education';
-import Contact from './files/Contact';
+import About from './files/jsx/About';
+import Space from './files/jsx/Space';
+import Skills from './files/jsx/Skills';
+import Education from './files/jsx/Education';
+import Contact from './files/jsx/Contact';
+import Projects from './files/jsx/Projects';
 
 class App extends Component {
   render() {
@@ -19,9 +20,12 @@ class App extends Component {
         <About/>
         <Space/>
         <Skills/>
+       
+        <Space/>
+        <Projects/>
         <Space/>
         <Education/>
-        <space/>
+       
 <Space/>
         <Contact/>
         

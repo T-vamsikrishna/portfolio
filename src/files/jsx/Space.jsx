@@ -1,5 +1,5 @@
 import React from 'react'
-import './space.css'
+import '../css/space.css'
 
 function Space() {
   return (

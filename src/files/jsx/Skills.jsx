@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import "./Skills.css";
+import "../css/Skills.css";
 
 function Skills() {
   const skills = [
